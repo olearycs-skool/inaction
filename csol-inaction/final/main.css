@@ -1,0 +1,122 @@
+html {
+    padding-top: 2%;
+}
+
+body{
+       background-color: rgb(0, 0, 0);
+    padding-left: 10%; 
+    padding-right: 10%; 
+    padding-bottom: 10%; 
+}
+
+@font-face {
+  font-family: 'Megabase';
+  src: url('fonts/MegabaseV3-ExtraBold copy.woff2') format('woff2'),
+       url('fonts/MegabaseV3-ExtraBold copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+@font-face {
+  font-family: 'Sectra';
+  src: url('fonts/GT-Sectra-Fine-Book-Trial copy.woff2') format('woff2'),
+       url('GT-Sectra-Fine-Book-Trial copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+@font-face {
+  font-family: 'Tiempos';
+  src: url('fonts/test-tiempos-text-vf-roman copy.woff2') format('woff2'),
+       url('fonts/test-tiempos-text-vf-roman copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+
+
+.gallery {
+  display: flex;
+ flex-direction:row;
+  gap: 25px;
+  max-width: 80%;
+}
+
+div.outer {
+    position: fixed;
+    bottom: 8px;
+    right: 16px;
+}
+
+div.outer img {
+    width: 15vw;
+    min-width: 60px;
+    max-width: 2000px;
+    height: auto;
+}
+
+div.inner {
+    position: fixed;
+    bottom: 8px;
+    left: 16px;
+}
+
+div.inner img {
+    width: 15vw;
+    min-width: 60px;
+    max-width: 2000px;
+    height: auto;
+    aspect-ratio: 0.75;
+}
+
+h1 {
+text-align: left;
+font-size: x-large;
+font-family:'Tiempos',sans-serif;
+  color: azure;
+  padding: 5%;
+}
+
+h2{
+    font-size: large;
+  font-family:'Sectra',sans-serif;
+   color: azure;
+   padding-top: 5%;
+}
+
+h3{
+    font-size: 1000%;
+  font-family:'Tiempos',sans-serif;
+   color: azure;
+   padding-top: 5%;
+}
+
+h4{
+  font-size: 600%;
+  font-family:'Tiempos',sans-serif;
+   color: azure;
+   padding-top: 5%;
+}
+
+h5{
+  font-size: 1200%;
+  font-family:'Tiempos',sans-serif;
+   color: azure;
+   padding-top: 5%;
+}
+
+h6{
+    font-size: 100%;
+  font-family:'Sectra',sans-serif;
+   color: azure;
+   padding-top: 5%;
+}
+
+
+.gallery img {
+  width: 35vw;
+  aspect-ratio: 1;
+}

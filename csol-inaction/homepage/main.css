@@ -1,0 +1,87 @@
+html {
+    background-color: rgb(255, 225, 225);
+    padding: 2%;
+}
+
+
+
+@font-face {
+  font-family: 'Megabase';
+  src: url('fonts/MegabaseV3-ExtraBold copy.woff2') format('woff2'),
+       url('fonts/MegabaseV3-ExtraBold copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+@font-face {
+  font-family: 'Sectra';
+  src: url('fonts/GT-Sectra-Fine-Book-Trial copy.woff2') format('woff2'),
+       url('GT-Sectra-Fine-Book-Trial copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+@font-face {
+  font-family: 'Tiempos';
+  src: url('fonts/test-tiempos-text-vf-roman copy.woff2') format('woff2'),
+       url('fonts/test-tiempos-text-vf-roman copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+h1 {
+  font-size: 60px;
+  font-family:'Megabase';
+  margin: 0;
+}
+
+h2 {
+  font-size: 36px;
+    font-family:'Sectra',sans-serif;
+      margin: 0;
+}
+
+a {
+  color:forestgreen;
+  font-family:'Sectra',sans-serif;
+  font-size: larger;
+  font-weight: bold;
+}
+
+li {
+  color:black;
+  font-family:'Sectra',sans-serif;
+  font-size: xx-large;
+  font-weight: bold;
+}
+
+img{
+display: inline;
+position: fixed;
+height:300px;
+width: auto;
+right: 5%;
+top:5%;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.spin {
+    animation: spin 7s linear 0s infinite normal;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    top: 10%;
+   right: 10%;
+    position: fixed;
+
+}
+
+
+/* margin is external spacing */
+/* option + shift + a for alt comment shortcut */

@@ -1,0 +1,56 @@
+html {
+    background-color: rgb(255, 225, 225);
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-bottom: 15%;
+}
+
+@font-face {
+  font-family: 'Sectra';
+  src: url('fonts/GT-Sectra-Fine-Book-Trial copy.woff2') format('woff2'),
+       url('GT-Sectra-Fine-Book-Trial copy.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Keeps text visible while loading */
+}
+
+img{
+display: inline;
+position: relative;
+align-self: left;
+padding: 15%;
+height: 300px;
+}
+
+li{
+    font-family: 'Sectra';
+     font-size: 100%;
+}
+
+ul{
+    font-family: 'Sectra';
+     font-size: 75%;
+}
+
+
+.special{
+background-color: black;
+color: aliceblue;
+padding: 15%;
+}
+
+h1 {
+  font-size: 200%;
+  font-family:'Sectra',sans-serif;
+}
+
+h2 {
+  font-size: 100%;
+  font-family:'Sectra',sans-serif;
+}
+
+p{
+ font-size: 75%;
+  font-family:'Sectra',sans-serif;
+
+}

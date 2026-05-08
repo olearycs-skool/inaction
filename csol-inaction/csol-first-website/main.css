@@ -1,0 +1,30 @@
+html {
+    background-color: burlywood;
+}
+
+p{
+    background-color: darkslateblue;
+    color:aliceblue;
+    text-align: center;
+    padding: 5%;
+}
+
+.special{
+background-color: black;
+color: aliceblue;
+}
+
+h1 {
+  border: 75px dotted rgb(59, 85, 213);
+  font-size: 60px;
+}
+
+h2 {
+  border: 4px groove rgb(1, 255, 158);
+}
+
+div {
+  border: double;
+}
+/* margin is external spacing */
+/* option + shift + a for alt comment shortcut */
